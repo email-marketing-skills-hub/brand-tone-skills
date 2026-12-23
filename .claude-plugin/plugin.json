@@ -1,0 +1,27 @@
+{
+  "name": "brand-voice-skills",
+  "displayName": "Brand Voice Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 independent AI agent skills for brand voice strategy, tone of voice guides, messaging, on-brand copy, terminology, product microcopy, localization and consistency review.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/brand-voice-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "brand voice",
+    "tone of voice",
+    "brand messaging",
+    "brand guidelines",
+    "copywriting",
+    "editorial style guide",
+    "brand consistency",
+    "microcopy",
+    "localization",
+    "agent skills"
+  ]
+}
