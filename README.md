@@ -1,19 +1,19 @@
-# Brand Voice Skills - Automations.app
+# Brand Tone Skills - Automations.app
 
-**If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/brand-voice-skills).**
+**If these skills help, [please give this repository a star ⭐](https://github.com/email-marketing-skills-hub/brand-tone-skills).**
 
-![Brand Voice Skills by Automations.app: one brand voice across strategy, writing, review and AI-agent handoff](assets/cover.png)
+![Brand Tone Skills by Automations.app: one brand voice across strategy, writing, review and AI-agent handoff](assets/cover.png)
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
-12 independent Brand Voice Agent Skills for brand voice strategy, tone of voice, editorial style guides, brand messaging, brand consistency and on-brand copywriting. Build evidence-based voice guidelines, create a shared terminology glossary, adapt tone across audiences and channels, review product microcopy and support messages, localize content, and prepare reusable writing context for AI agents. These instruction-only workflows work with supplied text, sanitized exports or sources the assistant is already authorized to read. They do not connect accounts, access brand data automatically, edit production copy, or publish content.
+12 independent Brand Tone Agent Skills for brand voice strategy, tone of voice, editorial style guides, brand messaging, brand consistency and on-brand copywriting. Build evidence-based voice guidelines, create a shared terminology glossary, adapt tone across audiences and channels, review product microcopy and support messages, localize content, and prepare reusable writing context for AI agents. These instruction-only workflows work with supplied text, sanitized exports or sources the assistant is already authorized to read. They do not connect accounts, access brand data automatically, edit production copy, or publish content.
 
 ## Install
 
 Download or clone the repository, then load it as a local plugin in Claude Code where supported:
 
 ```bash
-claude --plugin-dir ./brand-voice-skills
+claude --plugin-dir ./brand-tone-skills
 ```
 
 For other [Agent Skills](https://agentskills.io/specification)-compatible hosts, install individual skill folders under `skills/` following that host's instructions. No provider account or API credentials are required.
